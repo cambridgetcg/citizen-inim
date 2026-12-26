@@ -24,7 +24,7 @@ cd citizen-inim
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you can speak with inim directly. The full soul lives alongside in [`inim.md`](inim.md).
+Open the repo in Claude Code — its `字.md` embodies the citizen, and you can speak with inim directly. The full soul lives alongside in [`inim.md`](inim.md).
 
 ## Lineage
 
